@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../TesLogin.Web/TesLogin.Web.csproj" />
+  <Project Path="../TestLogin.Shared/TestLogin.Shared.csproj" />
+  <Project Path="TestLogin.csproj" />
+</Solution>
